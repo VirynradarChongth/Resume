@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Virynradar Chongthanadon - Resume',
-  description: 'Interactive resume',
+  title: 'VirynradarChongth',
+  description: 'Hii:) Welcome to my resume',
 };
 
 export default function RootLayout({
