@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://VirynradarChongth.github.io/vrrdresume/",
+  "homepage": "https://VirynradarChongth.github.io/Resume/",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
