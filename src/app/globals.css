@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-pink: #E5A2A0;
+  --color-chocolate: #6B3C2E;
+  --color-blue: #84ABCC;
+  --color-cream: #FFF7EC;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-chocolate);
+  font-family: 'IBM Plex Mono', monospace;
+  font-style: italic; /* Global Italic */
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Realistic Paper Textures */
+.paper-texture {
+  background-image: 
+    linear-gradient(to right, rgba(107, 60, 46, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(107, 60, 46, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.lined-paper {
+  background-color: white;
+  background-image: linear-gradient(#e1e1e1 1px, transparent 1px);
+  background-size: 100% 1.5rem;
+  line-height: 1.5rem;
+}
+
+.blueprint-paper {
+  background-color: #E5A2A0;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.2) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: white !important;
+}
+
+.blueprint-paper h2, .blueprint-paper h3, .blueprint-paper p, .blueprint-paper li, .blueprint-paper span {
+  color: white !important;
+  border-color: rgba(255,255,255,0.3) !important;
+}
+
+.graph-paper {
+  background-color: #f8fafc;
+  background-image: 
+    linear-gradient(#e2e8f0 1px, transparent 1px),
+    linear-gradient(90deg, #e2e8f0 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+
+/* Realistic Card Shadows */
+.realistic-shadow {
+  box-shadow: 
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+    0 2px 4px -1px rgba(0, 0, 0, 0.06),
+    0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Polaroid Styling */
+.polaroid {
+  background: white;
+  padding: 12px 12px 40px 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-pink);
+  border-radius: 4px;
+}
+
+/* Perspective for envelope */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
